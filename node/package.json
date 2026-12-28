@@ -1,0 +1,1 @@
+{"description":"Deep-ITM long call delta sleeve for predicted-options-all-week-01 on predicted.gg","engines":{"node":">=22"},"name":"delta-teduh-tenang","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs"},"type":"module","version":"1.0.0"}

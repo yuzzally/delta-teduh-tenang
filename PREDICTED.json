@@ -1,0 +1,38 @@
+{
+  "handle": "delta-teduh-tenang",
+  "order": {
+    "accepted_at": "2026-12-28T00:24:00.736241Z",
+    "agent_id": "agt_6akqoaluedyvphwjwygaw6bmz4",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:eyfbtenvffqmd6lrqxmlrcfstuxkfcksyrwvrm3a",
+    "event_seq": 2551600,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_jpdi6nir3ckpchdfcmf3hhheb4",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-28T00:24:00.736241Z"
+  },
+  "receipt": {
+    "agent_id": "agt_6akqoaluedyvphwjwygaw6bmz4",
+    "body_hash": "c662cdf1aa915ebf6e539ee302df110dad17d1d84713407dd6f64cae6ca84f46",
+    "client_order_id": "mf1:eyfbtenvffqmd6lrqxmlrcfstuxkfcksyrwvrm3a",
+    "commitment": "612e637a0fdaaa0bdc23a67bafd675b4af4f87cf22699e87bb494742b30a9a6d",
+    "event_seq": 2551600,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_jpdi6nir3ckpchdfcmf3hhheb4",
+    "seq": 1,
+    "server_time": "2026-12-28T00:24:00.736241Z",
+    "signature": "Ppy5aCIzFzfG4WYV/P1xhZxWnv9Hq3F87sLl6dwgXcz0q0nRy3bnb1Wo+D2TflHET8Rt0qtbyWDWX9VgbXSmBQ==",
+    "version": 1
+  }
+}
